@@ -1,9 +1,9 @@
 # Codex Project Template
 
-Универсальная структура для новых и существующих программных проектов. Первый профиль — Electron + TypeScript.
+Универсальная структура для новых и существующих программных проектов. Профили для Electron и Web используют TypeScript.
 
 - **Новый проект.** Создайте репозиторий через Use this template. Передайте агенту [промпт старта](prompts/START.md), назначение продукта и выбранный стек.
 - **Существующий проект.** Передайте агенту URL этого шаблона и [промпт импорта](prompts/IMPORT.md), работая в целевом проекте.
-- **Навигация.** [Ядро](docs/README.md) · [Дизайн](design/README.md) · [Профиль Electron](profiles/electron-typescript/README.md) · [Промпты](prompts/README.md).
+- **Навигация.** [Ядро](docs/README.md) · [Дизайн](design/README.md) · [Профиль Electron](profiles/electron-typescript/README.md) · [Профиль Web](profiles/web-react-vite/README.md) · [Промпты](prompts/README.md).
 
 Репозиторий из шаблона получает снимок файлов. Изменения ядра в действующий проект переносите адресно через [инструкцию импорта](IMPORT.md).
