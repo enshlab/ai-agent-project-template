@@ -1,6 +1,6 @@
 # Шаблон проектов для ИИ-агентов
 
-Универсальная структура для новых и существующих программных проектов. Доступны профили Electron, Web, Mobile и Browser Extension на TypeScript, WPF на C# и TUI на Rust.
+Универсальная структура для новых и существующих программных проектов. Доступны профили Electron, Web, Mobile и Browser Extension на TypeScript, WPF на C# и два профиля TUI на выбор.
 
 Общие правила хранятся в [AGENTS.md](AGENTS.md). В [руководстве по совместимости](AGENT_COMPATIBILITY.md) описано подключение для разных агентов.
 
@@ -42,7 +42,7 @@ https://github.com/enshlab/ai-agent-project-template
 
 Сначала работай в режиме чтения. Проверь Git-статус, действующие AGENTS.md и README, документацию, манифесты и реальные команды. Оцени, насколько легко новому агенту найти нужный модуль, понять правила дизайна и выбрать проверку. Сверь документы с кодом и найди конкретные расхождения. Если аудит уже есть, сверяй его выводы с текущими файлами.
 
-Затем прочитай IMPORT.md в репозитории шаблона и выбери профиль по фактическому стеку: Electron, Web, WPF, Mobile, Browser Extension или TUI. Для другого стека используй универсальное ядро. Сохрани структуру проекта и действующие инструкции. Дополни существующие документы, а новые добавляй только там, где для сведений нет подходящего места.
+Затем прочитай IMPORT.md в репозитории шаблона и выбери профиль по фактическому стеку: Electron, Web, WPF, Mobile, Browser Extension, TUI на Rust или TUI на TypeScript. Для другого стека используй универсальное ядро. Сохрани структуру проекта и действующие инструкции. Дополни существующие документы, а новые добавляй только там, где для сведений нет подходящего места.
 
 Сам заполни состояние проекта, границы модулей и команды по исходникам, манифестам и Git. Опиши 2–3 типовых маршрута от пользовательского действия до точки входа, владельца данных и адресной проверки. Если есть UI, укажи действующие стили, компоненты и доступные визуальные примеры.
 
@@ -77,7 +77,7 @@ https://github.com/enshlab/ai-agent-project-template
 Подключи к текущему проекту документационный шаблон:
 https://github.com/enshlab/ai-agent-project-template
 
-Прочитай IMPORT.md в репозитории шаблона. Выбери профиль Electron, Web, WPF, Mobile, Browser Extension или TUI по фактическому стеку проекта. Для другого стека используй универсальное ядро. Если есть предыдущий аудит, используй подтверждённые выводы как приоритеты.
+Прочитай IMPORT.md в репозитории шаблона. Выбери профиль Electron, Web, WPF, Mobile, Browser Extension, TUI на Rust или TUI на TypeScript по фактическому стеку проекта. Для другого стека используй универсальное ядро. Если есть предыдущий аудит, используй подтверждённые выводы как приоритеты.
 
 Проверь Git-статус и действующие инструкции. Сохрани структуру проекта и дополни существующие документы. Сам заполни состояние проекта, карту модулей и маршруты типовых изменений по коду и манифестам. Команды запуска, тестов и сборки бери из проекта. Если есть UI, добавь ссылки на реальные компоненты, токены и доступные примеры. Неподтверждённые сведения явно отметь.
 
@@ -90,4 +90,5 @@ https://github.com/enshlab/ai-agent-project-template
 
 - [Промпт старта отдельным файлом](prompts/START.md). Если хотите создать репозиторий вручную, используйте **Use this template**.
 - [Инструкция импорта](IMPORT.md) · [Ядро](docs/README.md) · [Дизайн](design/README.md) · [Другие промпты](prompts/README.md).
-- Профили: [Electron](profiles/electron-typescript/README.md) · [Web](profiles/web-react-vite/README.md) · [WPF](profiles/wpf-csharp/README.md) · [Mobile](profiles/mobile-expo/README.md) · [Browser Extension](profiles/browser-extension/README.md) · [TUI](profiles/tui-rust/README.md).
+- Профили: [Electron](profiles/electron-typescript/README.md) · [Web](profiles/web-react-vite/README.md) · [WPF](profiles/wpf-csharp/README.md) · [Mobile](profiles/mobile-expo/README.md) · [Browser Extension](profiles/browser-extension/README.md).
+- Для TUI выбирайте [Rust + Ratatui](profiles/tui-rust/README.md) для нативных утилит, панелей данных и программного 3D. Для интерактивной графики подойдёт [TypeScript + OpenTUI](profiles/tui-typescript/README.md) с анимацией, React-компонентами и сценами Three.js.
